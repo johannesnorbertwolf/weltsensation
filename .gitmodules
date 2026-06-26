@@ -1,0 +1,3 @@
+[submodule "tavli"]
+	path = tavli
+	url = https://github.com/johannesnorbertwolf/tavli
